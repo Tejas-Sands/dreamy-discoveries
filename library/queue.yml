@@ -381,13 +381,14 @@ items:
     startedAt: 2026-11-17T12:17:18.832Z
     doneAt: 2026-11-17T12:37:37.406Z
   - id: story-pip-balloon-party-31
-    status: pending
+    status: running
     slug: pip-balloon-party-31
     topic: Pip and the Balloon Penguin
     type: story
     hero: penguin
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-08T14:46:20.206Z
   - id: story-twinkle-cookie-baking-32
     status: pending
     slug: twinkle-cookie-baking-32
