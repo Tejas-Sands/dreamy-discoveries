@@ -381,7 +381,7 @@ items:
     startedAt: 2026-11-17T12:17:18.832Z
     doneAt: 2026-11-17T12:37:37.406Z
   - id: story-pip-balloon-party-31
-    status: running
+    status: pending
     slug: pip-balloon-party-31-welcome
     topic: Pip and the Balloon Penguin
     type: story
