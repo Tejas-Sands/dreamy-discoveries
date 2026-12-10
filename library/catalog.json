@@ -1261,6 +1261,30 @@
       "durationSec": 258,
       "renderedAt": "2026-11-17T12:37:37.130Z",
       "run": "44081655049"
+    },
+    {
+      "slug": "pip-balloon-party-31-welcome",
+      "revisionOf": "pip-balloon-party-31",
+      "title": "Pip and the Balloon Penguin",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "penguin",
+      "heroName": "Pip",
+      "palette": "sunshine",
+      "backgrounds": [
+        "bedroom"
+      ],
+      "lines": 52,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-pip-balloon-party-31-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-pip-balloon-party-31-welcome",
+      "durationSec": 227,
+      "renderedAt": "2026-12-10T18:57:23.949Z",
+      "run": "48619610898"
     }
   ],
   "compilations": []

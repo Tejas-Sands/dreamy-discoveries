@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-11-17T12:36:43.010Z",
+  "updatedAt": "2026-12-10T18:56:35.773Z",
   "counts": {
-    "stories": 45,
+    "stories": 46,
     "rhymes": 4,
-    "episodes": 49,
-    "stars": 120
+    "episodes": 50,
+    "stars": 122
   },
   "usage": {
     "tilly": 3,
@@ -43,13 +43,14 @@
     "pig": 1,
     "hedgehog": 1,
     "dinosaur": 1,
-    "dragon": 1
+    "dragon": 1,
+    "penguin": 1
   },
   "appeared": {
     "tilly": 7,
     "daisy": 11,
     "fiona": 6,
-    "ozzy": 10,
+    "ozzy": 11,
     "taffy": 9,
     "ben": 10,
     "hippo": 2,
@@ -80,7 +81,8 @@
     "chick": 1,
     "hedgehog": 2,
     "dinosaur": 1,
-    "dragon": 1
+    "dragon": 1,
+    "penguin": 1
   },
   "canon": [
     {
@@ -257,6 +259,11 @@
       "event": "First appearance: Spike the dragon.",
       "story": "spike-watering-garden-30-welcome",
       "at": "2026-11-17"
+    },
+    {
+      "event": "First appearance: Pip the penguin.",
+      "story": "pip-balloon-party-31-welcome",
+      "at": "2026-12-10"
     }
   ],
   "stories": [
@@ -2178,6 +2185,42 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-spike-watering-garden-30-welcome",
         "tag": "video-spike-watering-garden-30-welcome"
+      }
+    },
+    {
+      "id": "pip-balloon-party-31-welcome",
+      "revisionOf": "pip-balloon-party-31",
+      "type": "story",
+      "title": "Pip and the Balloon Penguin",
+      "hero": "penguin",
+      "heroName": "Pip",
+      "cast": [
+        "penguin",
+        "ozzy"
+      ],
+      "moral": null,
+      "moralRhyme": null,
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "bedroom"
+      ],
+      "palette": "sunshine",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-10"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-pip-balloon-party-31-welcome",
+        "tag": "video-pip-balloon-party-31-welcome"
       }
     }
   ]

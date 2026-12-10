@@ -1,6 +1,6 @@
 # Sunny Meadow standby story bank
 
-**108 stories · 71 available · 37 used**
+**108 stories · 70 available · 38 used**
 
 Complete scripts for preschool moral-story episodes. Each includes dialogue, narration, two child choices, a visible repair and a moral chant.
 
@@ -235,7 +235,7 @@ node scripts/standby.mjs used --slug <story-slug> --release <video-url>
 
 | Read story | Co-star | Setting | Moral | Status |
 | --- | --- | --- | --- | --- |
-| [Pip and the Balloon Penguin](standby/pip-balloon-party-31.md) | Professor Ozzy | bedroom |  | Available |
+| [Pip and the Balloon Penguin](standby/pip-balloon-party-31.md) | Professor Ozzy | bedroom |  | Used · 2026-12-10 |
 
 ## Percy
 

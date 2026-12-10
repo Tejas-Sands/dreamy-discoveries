@@ -1,6 +1,6 @@
 # Pip and the Balloon Penguin
 
-**Status:** Available
+**Status:** Used · 2026-12-10
 
 **Hero:** Pip
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/pip-balloon-party-31.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `pip-balloon-party-31`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-pip-balloon-party-31-welcome)
 
 ## Read the story
 
