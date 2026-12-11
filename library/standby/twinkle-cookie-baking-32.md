@@ -1,6 +1,6 @@
 # Twinkle and the Too-Hot Cookie Tray
 
-**Status:** Available
+**Status:** Used · 2026-12-11
 
 **Hero:** Twinkle
 
@@ -17,6 +17,8 @@ Waiting for a grown-up’s help can keep a fun task safe.
 [Production script](../scripts/twinkle-cookie-baking-32.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `twinkle-cookie-baking-32`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-twinkle-cookie-baking-32-welcome)
 
 ## Read the story
 

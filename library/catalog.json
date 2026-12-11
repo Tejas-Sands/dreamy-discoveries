@@ -1285,6 +1285,30 @@
       "durationSec": 227,
       "renderedAt": "2026-12-10T18:57:23.949Z",
       "run": "48619610898"
+    },
+    {
+      "slug": "twinkle-cookie-baking-32-welcome",
+      "revisionOf": "twinkle-cookie-baking-32",
+      "title": "Twinkle and the Too-Hot Cookie Tray",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "star",
+      "heroName": "Twinkle",
+      "palette": "meadow",
+      "backgrounds": [
+        "kitchen"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-twinkle-cookie-baking-32-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-twinkle-cookie-baking-32-welcome",
+      "durationSec": 261,
+      "renderedAt": "2026-12-11T20:10:57.044Z",
+      "run": "48863701739"
     }
   ],
   "compilations": []

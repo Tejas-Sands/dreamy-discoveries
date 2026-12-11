@@ -1,6 +1,6 @@
 # Sunny Meadow standby story bank
 
-**108 stories · 70 available · 38 used**
+**108 stories · 69 available · 39 used**
 
 Complete scripts for preschool moral-story episodes. Each includes dialogue, narration, two child choices, a visible repair and a moral chant.
 
@@ -280,7 +280,7 @@ node scripts/standby.mjs used --slug <story-slug> --release <video-url>
 
 | Read story | Co-star | Setting | Moral | Status |
 | --- | --- | --- | --- | --- |
-| [Twinkle and the Too-Hot Cookie Tray](standby/twinkle-cookie-baking-32.md) | Finn | kitchen | Waiting for a grown-up’s help can keep a fun task safe. | Available |
+| [Twinkle and the Too-Hot Cookie Tray](standby/twinkle-cookie-baking-32.md) | Finn | kitchen | Waiting for a grown-up’s help can keep a fun task safe. | Used · 2026-12-11 |
 
 ## Tigress
 

@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-10T18:56:35.773Z",
+  "updatedAt": "2026-12-11T20:10:04.572Z",
   "counts": {
-    "stories": 46,
+    "stories": 47,
     "rhymes": 4,
-    "episodes": 50,
-    "stars": 122
+    "episodes": 51,
+    "stars": 124
   },
   "usage": {
     "tilly": 3,
@@ -44,7 +44,8 @@
     "hedgehog": 1,
     "dinosaur": 1,
     "dragon": 1,
-    "penguin": 1
+    "penguin": 1,
+    "star": 1
   },
   "appeared": {
     "tilly": 7,
@@ -60,7 +61,7 @@
     "mouse": 3,
     "squirrel": 4,
     "panda": 3,
-    "fish": 3,
+    "fish": 4,
     "koala": 2,
     "ladybug": 1,
     "giraffe": 1,
@@ -82,7 +83,8 @@
     "hedgehog": 2,
     "dinosaur": 1,
     "dragon": 1,
-    "penguin": 1
+    "penguin": 1,
+    "star": 1
   },
   "canon": [
     {
@@ -264,6 +266,11 @@
       "event": "First appearance: Pip the penguin.",
       "story": "pip-balloon-party-31-welcome",
       "at": "2026-12-10"
+    },
+    {
+      "event": "First appearance: Twinkle the star.",
+      "story": "twinkle-cookie-baking-32-welcome",
+      "at": "2026-12-11"
     }
   ],
   "stories": [
@@ -2221,6 +2228,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-pip-balloon-party-31-welcome",
         "tag": "video-pip-balloon-party-31-welcome"
+      }
+    },
+    {
+      "id": "twinkle-cookie-baking-32-welcome",
+      "revisionOf": "twinkle-cookie-baking-32",
+      "type": "story",
+      "title": "Twinkle and the Too-Hot Cookie Tray",
+      "hero": "star",
+      "heroName": "Twinkle",
+      "cast": [
+        "star",
+        "fish"
+      ],
+      "moral": "Waiting for a grown-up’s help can keep a fun task safe.",
+      "moralRhyme": [
+        "Little seeds need time to grow,",
+        "Watch the changes, soft and slow!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "kitchen"
+      ],
+      "palette": "meadow",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-11"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-twinkle-cookie-baking-32-welcome",
+        "tag": "video-twinkle-cookie-baking-32-welcome"
       }
     }
   ]
