@@ -391,7 +391,7 @@ items:
     startedAt: 2026-12-10T18:43:58.768Z
     doneAt: 2026-12-10T18:57:24.299Z
   - id: story-twinkle-cookie-baking-32
-    status: running
+    status: pending
     slug: twinkle-cookie-baking-32-welcome
     topic: Twinkle and the Too-Hot Cookie Tray
     type: story
