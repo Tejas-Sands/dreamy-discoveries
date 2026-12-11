@@ -391,13 +391,14 @@ items:
     startedAt: 2026-12-10T18:43:58.768Z
     doneAt: 2026-12-10T18:57:24.299Z
   - id: story-twinkle-cookie-baking-32
-    status: pending
+    status: running
     slug: twinkle-cookie-baking-32
     topic: Twinkle and the Too-Hot Cookie Tray
     type: story
     hero: star
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-11T19:58:04.688Z
   - id: story-wally-leaf-leaf-33
     status: pending
     slug: wally-leaf-leaf-33
