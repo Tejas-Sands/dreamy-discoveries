@@ -402,7 +402,7 @@ items:
     doneAt: 2026-12-12T18:56:28.882Z
   - id: story-wally-leaf-leaf-33
     status: running
-    slug: wally-leaf-leaf-33
+    slug: wally-leaf-leaf-33-welcome
     topic: Wally and the Windy Leaf Delivery
     type: story
     hero: whale
