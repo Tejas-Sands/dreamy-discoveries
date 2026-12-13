@@ -1,6 +1,6 @@
 # Wally and the Windy Leaf Delivery
 
-**Status:** Available
+**Status:** Used · 2026-12-13
 
 **Hero:** Wally
 
@@ -17,6 +17,8 @@ Securing a load can make carrying it easier.
 [Production script](../scripts/wally-leaf-leaf-33.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `wally-leaf-leaf-33`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-wally-leaf-leaf-33-welcome)
 
 ## Read the story
 

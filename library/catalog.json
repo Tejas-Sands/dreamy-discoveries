@@ -1309,6 +1309,32 @@
       "durationSec": 261,
       "renderedAt": "2026-12-12T18:56:28.530Z",
       "run": "49011774897"
+    },
+    {
+      "slug": "wally-leaf-leaf-33-welcome",
+      "revisionOf": "wally-leaf-leaf-33",
+      "title": "Wally and the Windy Leaf Delivery",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "whale",
+      "heroName": "Wally",
+      "palette": "forest",
+      "backgrounds": [
+        "autumn",
+        "garden",
+        "bedroom"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-wally-leaf-leaf-33-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-wally-leaf-leaf-33-welcome",
+      "durationSec": 263,
+      "renderedAt": "2026-12-13T18:28:49.246Z",
+      "run": "49145345640"
     }
   ],
   "compilations": []

@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-12T18:55:29.424Z",
+  "updatedAt": "2026-12-13T18:27:50.830Z",
   "counts": {
-    "stories": 47,
+    "stories": 48,
     "rhymes": 4,
-    "episodes": 51,
-    "stars": 124
+    "episodes": 52,
+    "stars": 126
   },
   "usage": {
     "tilly": 3,
@@ -16,7 +16,7 @@
     "ben": 3,
     "fiona": 3,
     "hippo": 2,
-    "whale": 1,
+    "whale": 2,
     "mouse": 1,
     "squirrel": 1,
     "panda": 1,
@@ -56,13 +56,13 @@
     "ben": 10,
     "hippo": 2,
     "frog": 4,
-    "whale": 1,
+    "whale": 2,
     "pig": 4,
     "mouse": 3,
     "squirrel": 4,
     "panda": 3,
     "fish": 4,
-    "koala": 2,
+    "koala": 3,
     "ladybug": 1,
     "giraffe": 1,
     "elephant": 1,
@@ -2267,6 +2267,47 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-twinkle-cookie-baking-32-welcome",
         "tag": "video-twinkle-cookie-baking-32-welcome"
+      }
+    },
+    {
+      "id": "wally-leaf-leaf-33-welcome",
+      "revisionOf": "wally-leaf-leaf-33",
+      "type": "story",
+      "title": "Wally and the Windy Leaf Delivery",
+      "hero": "whale",
+      "heroName": "Wally",
+      "cast": [
+        "whale",
+        "koala"
+      ],
+      "moral": "Securing a load can make carrying it easier.",
+      "moralRhyme": [
+        "Stop and look before you go,",
+        "Check the things you need to know!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "autumn",
+        "garden",
+        "bedroom"
+      ],
+      "palette": "forest",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-13"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-wally-leaf-leaf-33-welcome",
+        "tag": "video-wally-leaf-leaf-33-welcome"
       }
     }
   ]

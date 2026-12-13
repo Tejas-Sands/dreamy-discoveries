@@ -1,6 +1,6 @@
 # Sunny Meadow standby story bank
 
-**108 stories · 69 available · 39 used**
+**108 stories · 68 available · 40 used**
 
 Complete scripts for preschool moral-story episodes. Each includes dialogue, narration, two child choices, a visible repair and a moral chant.
 
@@ -303,7 +303,7 @@ node scripts/standby.mjs used --slug <story-slug> --release <video-url>
 | Read story | Co-star | Setting | Moral | Status |
 | --- | --- | --- | --- | --- |
 | [Wally and the Upside-Down Picnic](standby/wally-shell-tide-1.md) | Percy | beach |  | Used · 2026-10-11 |
-| [Wally and the Windy Leaf Delivery](standby/wally-leaf-leaf-33.md) | Kevin | autumn, garden, bedroom | Securing a load can make carrying it easier. | Available |
+| [Wally and the Windy Leaf Delivery](standby/wally-leaf-leaf-33.md) | Kevin | autumn, garden, bedroom | Securing a load can make carrying it easier. | Used · 2026-12-13 |
 | [Wally and the Seaweed Wig](standby/wally-and-the-seaweed-wig.md) | Finn | underwater |  | Available |
 
 ## Ziggy
