@@ -401,13 +401,14 @@ items:
     startedAt: 2026-12-12T18:44:25.850Z
     doneAt: 2026-12-12T18:56:28.882Z
   - id: story-wally-leaf-leaf-33
-    status: pending
+    status: running
     slug: wally-leaf-leaf-33
     topic: Wally and the Windy Leaf Delivery
     type: story
     hero: whale
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-13T18:13:08.031Z
   - id: story-squeaks-sand-sand-34
     status: pending
     slug: squeaks-sand-sand-34
