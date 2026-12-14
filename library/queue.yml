@@ -412,7 +412,7 @@ items:
     doneAt: 2026-12-13T18:28:49.541Z
   - id: story-squeaks-sand-sand-34
     status: running
-    slug: squeaks-sand-sand-34
+    slug: squeaks-sand-sand-34-welcome
     topic: Squeaks and the Sand Giant
     type: story
     hero: mouse
