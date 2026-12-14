@@ -411,7 +411,7 @@ items:
     startedAt: 2026-12-13T18:13:08.031Z
     doneAt: 2026-12-13T18:28:49.541Z
   - id: story-squeaks-sand-sand-34
-    status: running
+    status: done
     slug: squeaks-sand-sand-34-welcome
     topic: Squeaks and the Sand Giant
     type: story
@@ -419,6 +419,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-14T19:52:31.246Z
+    doneAt: 2026-12-14T20:06:37.121Z
   - id: story-nutty-paper-star-35
     status: pending
     slug: nutty-paper-star-35

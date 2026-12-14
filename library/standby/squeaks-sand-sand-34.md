@@ -1,6 +1,6 @@
 # Squeaks and the Sand Giant
 
-**Status:** Available
+**Status:** Used · 2026-12-14
 
 **Hero:** Squeaks
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/squeaks-sand-sand-34.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `squeaks-sand-sand-34`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-squeaks-sand-sand-34-welcome)
 
 ## Read the story
 

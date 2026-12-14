@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-13T18:27:50.830Z",
+  "updatedAt": "2026-12-14T20:05:47.270Z",
   "counts": {
-    "stories": 48,
+    "stories": 49,
     "rhymes": 4,
-    "episodes": 52,
-    "stars": 126
+    "episodes": 53,
+    "stars": 128
   },
   "usage": {
     "tilly": 3,
@@ -17,7 +17,7 @@
     "fiona": 3,
     "hippo": 2,
     "whale": 2,
-    "mouse": 1,
+    "mouse": 2,
     "squirrel": 1,
     "panda": 1,
     "koala": 1,
@@ -51,14 +51,14 @@
     "tilly": 7,
     "daisy": 11,
     "fiona": 6,
-    "ozzy": 11,
+    "ozzy": 12,
     "taffy": 9,
     "ben": 10,
     "hippo": 2,
     "frog": 4,
     "whale": 2,
     "pig": 4,
-    "mouse": 3,
+    "mouse": 4,
     "squirrel": 4,
     "panda": 3,
     "fish": 4,
@@ -2308,6 +2308,42 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-wally-leaf-leaf-33-welcome",
         "tag": "video-wally-leaf-leaf-33-welcome"
+      }
+    },
+    {
+      "id": "squeaks-sand-sand-34-welcome",
+      "revisionOf": "squeaks-sand-sand-34",
+      "type": "story",
+      "title": "Squeaks and the Sand Giant",
+      "hero": "mouse",
+      "heroName": "Squeaks",
+      "cast": [
+        "mouse",
+        "ozzy"
+      ],
+      "moral": null,
+      "moralRhyme": null,
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "beach"
+      ],
+      "palette": "ocean",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-14"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-squeaks-sand-sand-34-welcome",
+        "tag": "video-squeaks-sand-sand-34-welcome"
       }
     }
   ]

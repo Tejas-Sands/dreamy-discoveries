@@ -1335,6 +1335,30 @@
       "durationSec": 263,
       "renderedAt": "2026-12-13T18:28:49.246Z",
       "run": "49145345640"
+    },
+    {
+      "slug": "squeaks-sand-sand-34-welcome",
+      "revisionOf": "squeaks-sand-sand-34",
+      "title": "Squeaks and the Sand Giant",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "mouse",
+      "heroName": "Squeaks",
+      "palette": "ocean",
+      "backgrounds": [
+        "beach"
+      ],
+      "lines": 52,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-squeaks-sand-sand-34-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-squeaks-sand-sand-34-welcome",
+      "durationSec": 229,
+      "renderedAt": "2026-12-14T20:06:36.814Z",
+      "run": "49377766020"
     }
   ],
   "compilations": []
