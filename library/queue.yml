@@ -421,13 +421,14 @@ items:
     startedAt: 2026-12-14T19:52:31.246Z
     doneAt: 2026-12-14T20:06:37.121Z
   - id: story-nutty-paper-star-35
-    status: pending
+    status: running
     slug: nutty-paper-star-35
     topic: Nutty and the Star Delivery Mix-Up
     type: story
     hero: squirrel
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-15T23:38:08.834Z
   - id: story-bao-sock-puppet-36
     status: pending
     slug: bao-sock-puppet-36
