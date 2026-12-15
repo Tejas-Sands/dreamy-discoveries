@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-14T20:05:47.270Z",
+  "updatedAt": "2026-12-15T23:51:16.321Z",
   "counts": {
-    "stories": 49,
+    "stories": 50,
     "rhymes": 4,
-    "episodes": 53,
-    "stars": 128
+    "episodes": 54,
+    "stars": 130
   },
   "usage": {
     "tilly": 3,
@@ -18,7 +18,7 @@
     "hippo": 2,
     "whale": 2,
     "mouse": 2,
-    "squirrel": 1,
+    "squirrel": 2,
     "panda": 1,
     "koala": 1,
     "ladybug": 1,
@@ -53,13 +53,13 @@
     "fiona": 6,
     "ozzy": 12,
     "taffy": 9,
-    "ben": 10,
+    "ben": 11,
     "hippo": 2,
     "frog": 4,
     "whale": 2,
     "pig": 4,
     "mouse": 4,
-    "squirrel": 4,
+    "squirrel": 5,
     "panda": 3,
     "fish": 4,
     "koala": 3,
@@ -2344,6 +2344,46 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-squeaks-sand-sand-34-welcome",
         "tag": "video-squeaks-sand-sand-34-welcome"
+      }
+    },
+    {
+      "id": "nutty-paper-star-35-welcome",
+      "revisionOf": "nutty-paper-star-35",
+      "type": "story",
+      "title": "Nutty and the Star Delivery Mix-Up",
+      "hero": "squirrel",
+      "heroName": "Nutty",
+      "cast": [
+        "squirrel",
+        "ben"
+      ],
+      "moral": "Checking names before delivering can save someone a confusing surprise.",
+      "moralRhyme": [
+        "Stop and look before you go,",
+        "Check the things you need to know!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "bedroom",
+        "garden"
+      ],
+      "palette": "candy",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-15"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-nutty-paper-star-35-welcome",
+        "tag": "video-nutty-paper-star-35-welcome"
       }
     }
   ]

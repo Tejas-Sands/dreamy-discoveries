@@ -1,6 +1,6 @@
 # Nutty and the Star Delivery Mix-Up
 
-**Status:** Available
+**Status:** Used · 2026-12-15
 
 **Hero:** Nutty
 
@@ -17,6 +17,8 @@ Checking names before delivering can save someone a confusing surprise.
 [Production script](../scripts/nutty-paper-star-35.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `nutty-paper-star-35`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-nutty-paper-star-35-welcome)
 
 ## Read the story
 

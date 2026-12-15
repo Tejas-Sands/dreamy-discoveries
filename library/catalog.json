@@ -1359,6 +1359,31 @@
       "durationSec": 229,
       "renderedAt": "2026-12-14T20:06:36.814Z",
       "run": "49377766020"
+    },
+    {
+      "slug": "nutty-paper-star-35-welcome",
+      "revisionOf": "nutty-paper-star-35",
+      "title": "Nutty and the Star Delivery Mix-Up",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "squirrel",
+      "heroName": "Nutty",
+      "palette": "candy",
+      "backgrounds": [
+        "bedroom",
+        "garden"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-nutty-paper-star-35-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-nutty-paper-star-35-welcome",
+      "durationSec": 269,
+      "renderedAt": "2026-12-15T23:52:08.061Z",
+      "run": "49675609657"
     }
   ],
   "compilations": []
