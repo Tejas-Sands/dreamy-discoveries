@@ -422,7 +422,7 @@ items:
     doneAt: 2026-12-14T20:06:37.121Z
   - id: story-nutty-paper-star-35
     status: running
-    slug: nutty-paper-star-35
+    slug: nutty-paper-star-35-welcome
     topic: Nutty and the Star Delivery Mix-Up
     type: story
     hero: squirrel
