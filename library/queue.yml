@@ -432,7 +432,7 @@ items:
     doneAt: 2026-12-15T23:52:08.383Z
   - id: story-bao-sock-puppet-36
     status: running
-    slug: bao-sock-puppet-36
+    slug: bao-sock-puppet-36-welcome
     topic: Bao and the Puppet That Would Not Bow
     type: story
     hero: panda
