@@ -1384,6 +1384,30 @@
       "durationSec": 269,
       "renderedAt": "2026-12-15T23:52:08.061Z",
       "run": "49675609657"
+    },
+    {
+      "slug": "bao-sock-puppet-36-welcome",
+      "revisionOf": "bao-sock-puppet-36",
+      "title": "Bao and the Puppet That Would Not Bow",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "panda",
+      "heroName": "Bao",
+      "palette": "sunshine",
+      "backgrounds": [
+        "bedroom"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bao-sock-puppet-36-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bao-sock-puppet-36-welcome",
+      "durationSec": 258,
+      "renderedAt": "2026-12-16T14:57:37.732Z",
+      "run": "49823146862"
     }
   ],
   "compilations": []

@@ -1,6 +1,6 @@
 # Bao and the Puppet That Would Not Bow
 
-**Status:** Available
+**Status:** Used · 2026-12-16
 
 **Hero:** Bao
 
@@ -17,6 +17,8 @@ Practicing one small step can make a tricky performance easier.
 [Production script](../scripts/bao-sock-puppet-36.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `bao-sock-puppet-36`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bao-sock-puppet-36-welcome)
 
 ## Read the story
 

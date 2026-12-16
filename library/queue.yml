@@ -431,7 +431,7 @@ items:
     startedAt: 2026-12-15T23:38:08.834Z
     doneAt: 2026-12-15T23:52:08.383Z
   - id: story-bao-sock-puppet-36
-    status: running
+    status: done
     slug: bao-sock-puppet-36-welcome
     topic: Bao and the Puppet That Would Not Bow
     type: story
@@ -439,6 +439,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-16T14:44:07.891Z
+    doneAt: 2026-12-16T14:57:37.963Z
   - id: story-kevin-fruit-fruit-37
     status: pending
     slug: kevin-fruit-fruit-37

@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-15T23:51:16.321Z",
+  "updatedAt": "2026-12-16T14:56:51.232Z",
   "counts": {
-    "stories": 50,
+    "stories": 51,
     "rhymes": 4,
-    "episodes": 54,
-    "stars": 130
+    "episodes": 55,
+    "stars": 132
   },
   "usage": {
     "tilly": 3,
@@ -19,7 +19,7 @@
     "whale": 2,
     "mouse": 2,
     "squirrel": 2,
-    "panda": 1,
+    "panda": 2,
     "koala": 1,
     "ladybug": 1,
     "giraffe": 1,
@@ -60,13 +60,13 @@
     "pig": 4,
     "mouse": 4,
     "squirrel": 5,
-    "panda": 3,
+    "panda": 4,
     "fish": 4,
     "koala": 3,
     "ladybug": 1,
     "giraffe": 1,
     "elephant": 1,
-    "cat": 2,
+    "cat": 3,
     "lion": 1,
     "bee": 2,
     "monkey": 1,
@@ -2384,6 +2384,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-nutty-paper-star-35-welcome",
         "tag": "video-nutty-paper-star-35-welcome"
+      }
+    },
+    {
+      "id": "bao-sock-puppet-36-welcome",
+      "revisionOf": "bao-sock-puppet-36",
+      "type": "story",
+      "title": "Bao and the Puppet That Would Not Bow",
+      "hero": "panda",
+      "heroName": "Bao",
+      "cast": [
+        "panda",
+        "cat"
+      ],
+      "moral": "Practicing one small step can make a tricky performance easier.",
+      "moralRhyme": [
+        "Stop and look before you go,",
+        "Check the things you need to know!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "bedroom"
+      ],
+      "palette": "sunshine",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-16"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bao-sock-puppet-36-welcome",
+        "tag": "video-bao-sock-puppet-36-welcome"
       }
     }
   ]
