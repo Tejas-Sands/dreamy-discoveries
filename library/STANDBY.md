@@ -1,6 +1,6 @@
 # Sunny Meadow standby story bank
 
-**108 stories · 65 available · 43 used**
+**108 stories · 64 available · 44 used**
 
 Complete scripts for preschool moral-story episodes. Each includes dialogue, narration, two child choices, a visible repair and a moral chant.
 
@@ -191,7 +191,7 @@ node scripts/standby.mjs used --slug <story-slug> --release <video-url>
 | Read story | Co-star | Setting | Moral | Status |
 | --- | --- | --- | --- | --- |
 | [Kevin and the Kite That Would Not Fly](standby/kevin-kite-kite-5.md) | Professor Ozzy | park, meadow | Changing one small thing can help when a plan fails. | Used · 2026-10-15 |
-| [Kevin and the Very Long Banana](standby/kevin-fruit-fruit-37.md) | Buzz | kitchen |  | Available |
+| [Kevin and the Very Long Banana](standby/kevin-fruit-fruit-37.md) | Buzz | kitchen |  | Used · 2026-12-17 |
 
 ## Dot
 

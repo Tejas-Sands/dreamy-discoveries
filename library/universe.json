@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-16T14:56:51.232Z",
+  "updatedAt": "2026-12-17T10:34:20.039Z",
   "counts": {
-    "stories": 51,
+    "stories": 52,
     "rhymes": 4,
-    "episodes": 55,
-    "stars": 132
+    "episodes": 56,
+    "stars": 134
   },
   "usage": {
     "tilly": 3,
@@ -20,7 +20,7 @@
     "mouse": 2,
     "squirrel": 2,
     "panda": 2,
-    "koala": 1,
+    "koala": 2,
     "ladybug": 1,
     "giraffe": 1,
     "elephant": 1,
@@ -62,13 +62,13 @@
     "squirrel": 5,
     "panda": 4,
     "fish": 4,
-    "koala": 3,
+    "koala": 4,
     "ladybug": 1,
     "giraffe": 1,
     "elephant": 1,
     "cat": 3,
     "lion": 1,
-    "bee": 2,
+    "bee": 3,
     "monkey": 1,
     "raccoon": 2,
     "sheep": 1,
@@ -2423,6 +2423,42 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bao-sock-puppet-36-welcome",
         "tag": "video-bao-sock-puppet-36-welcome"
+      }
+    },
+    {
+      "id": "kevin-fruit-fruit-37-welcome",
+      "revisionOf": "kevin-fruit-fruit-37",
+      "type": "story",
+      "title": "Kevin and the Very Long Banana",
+      "hero": "koala",
+      "heroName": "Kevin",
+      "cast": [
+        "koala",
+        "bee"
+      ],
+      "moral": null,
+      "moralRhyme": null,
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "kitchen"
+      ],
+      "palette": "meadow",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-17"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-kevin-fruit-fruit-37-welcome",
+        "tag": "video-kevin-fruit-fruit-37-welcome"
       }
     }
   ]

@@ -441,7 +441,7 @@ items:
     startedAt: 2026-12-16T14:44:07.891Z
     doneAt: 2026-12-16T14:57:37.963Z
   - id: story-kevin-fruit-fruit-37
-    status: running
+    status: done
     slug: kevin-fruit-fruit-37-welcome
     topic: Kevin and the Very Long Banana
     type: story
@@ -449,6 +449,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-17T10:18:32.921Z
+    doneAt: 2026-12-17T10:35:19.779Z
   - id: story-dot-towel-pool-38
     status: pending
     slug: dot-towel-pool-38

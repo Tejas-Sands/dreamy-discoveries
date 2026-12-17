@@ -1408,6 +1408,30 @@
       "durationSec": 258,
       "renderedAt": "2026-12-16T14:57:37.732Z",
       "run": "49823146862"
+    },
+    {
+      "slug": "kevin-fruit-fruit-37-welcome",
+      "revisionOf": "kevin-fruit-fruit-37",
+      "title": "Kevin and the Very Long Banana",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "koala",
+      "heroName": "Kevin",
+      "palette": "meadow",
+      "backgrounds": [
+        "kitchen"
+      ],
+      "lines": 52,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-kevin-fruit-fruit-37-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-kevin-fruit-fruit-37-welcome",
+      "durationSec": 238,
+      "renderedAt": "2026-12-17T10:35:19.371Z",
+      "run": "50029781940"
     }
   ],
   "compilations": []

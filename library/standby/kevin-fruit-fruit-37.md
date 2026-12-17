@@ -1,6 +1,6 @@
 # Kevin and the Very Long Banana
 
-**Status:** Available
+**Status:** Used · 2026-12-17
 
 **Hero:** Kevin
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/kevin-fruit-fruit-37.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `kevin-fruit-fruit-37`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-kevin-fruit-fruit-37-welcome)
 
 ## Read the story
 
