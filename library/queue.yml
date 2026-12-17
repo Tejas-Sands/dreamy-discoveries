@@ -442,7 +442,7 @@ items:
     doneAt: 2026-12-16T14:57:37.963Z
   - id: story-kevin-fruit-fruit-37
     status: running
-    slug: kevin-fruit-fruit-37
+    slug: kevin-fruit-fruit-37-welcome
     topic: Kevin and the Very Long Banana
     type: story
     hero: koala
