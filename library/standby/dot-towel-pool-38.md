@@ -1,6 +1,6 @@
 # Dot and the Towel Bigger Than Her
 
-**Status:** Available
+**Status:** Used · 2026-12-18
 
 **Hero:** Dot
 
@@ -17,6 +17,8 @@ Choosing a job that fits can make everyone’s help useful.
 [Production script](../scripts/dot-towel-pool-38.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `dot-towel-pool-38`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-dot-towel-pool-38-welcome)
 
 ## Read the story
 

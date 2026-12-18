@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-17T10:34:20.039Z",
+  "updatedAt": "2026-12-18T10:11:50.237Z",
   "counts": {
-    "stories": 52,
+    "stories": 53,
     "rhymes": 4,
-    "episodes": 56,
-    "stars": 134
+    "episodes": 57,
+    "stars": 136
   },
   "usage": {
     "tilly": 3,
@@ -21,7 +21,7 @@
     "squirrel": 2,
     "panda": 2,
     "koala": 2,
-    "ladybug": 1,
+    "ladybug": 2,
     "giraffe": 1,
     "elephant": 1,
     "lion": 1,
@@ -55,7 +55,7 @@
     "taffy": 9,
     "ben": 11,
     "hippo": 2,
-    "frog": 4,
+    "frog": 5,
     "whale": 2,
     "pig": 4,
     "mouse": 4,
@@ -63,7 +63,7 @@
     "panda": 4,
     "fish": 4,
     "koala": 4,
-    "ladybug": 1,
+    "ladybug": 2,
     "giraffe": 1,
     "elephant": 1,
     "cat": 3,
@@ -2459,6 +2459,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-kevin-fruit-fruit-37-welcome",
         "tag": "video-kevin-fruit-fruit-37-welcome"
+      }
+    },
+    {
+      "id": "dot-towel-pool-38-welcome",
+      "revisionOf": "dot-towel-pool-38",
+      "type": "story",
+      "title": "Dot and the Towel Bigger Than Her",
+      "hero": "ladybug",
+      "heroName": "Dot",
+      "cast": [
+        "ladybug",
+        "frog"
+      ],
+      "moral": "Choosing a job that fits can make everyone’s help useful.",
+      "moralRhyme": [
+        "Make some room for me and you,",
+        "There is space to join in too!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "pond"
+      ],
+      "palette": "forest",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-18"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-dot-towel-pool-38-welcome",
+        "tag": "video-dot-towel-pool-38-welcome"
       }
     }
   ]

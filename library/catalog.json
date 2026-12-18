@@ -1432,6 +1432,30 @@
       "durationSec": 238,
       "renderedAt": "2026-12-17T10:35:19.371Z",
       "run": "50029781940"
+    },
+    {
+      "slug": "dot-towel-pool-38-welcome",
+      "revisionOf": "dot-towel-pool-38",
+      "title": "Dot and the Towel Bigger Than Her",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "ladybug",
+      "heroName": "Dot",
+      "palette": "forest",
+      "backgrounds": [
+        "pond"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-dot-towel-pool-38-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-dot-towel-pool-38-welcome",
+      "durationSec": 251,
+      "renderedAt": "2026-12-18T10:11:51.056Z",
+      "run": "50270997950"
     }
   ],
   "compilations": []
