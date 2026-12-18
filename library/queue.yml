@@ -451,7 +451,7 @@ items:
     startedAt: 2026-12-17T10:18:32.921Z
     doneAt: 2026-12-17T10:35:19.779Z
   - id: story-dot-towel-pool-38
-    status: running
+    status: pending
     slug: dot-towel-pool-38-welcome
     topic: Dot and the Towel Bigger Than Her
     type: story
