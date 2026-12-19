@@ -451,7 +451,7 @@ items:
     startedAt: 2026-12-17T10:18:32.921Z
     doneAt: 2026-12-17T10:35:19.779Z
   - id: story-dot-towel-pool-38
-    status: running
+    status: done
     slug: dot-towel-pool-38-welcome
     topic: Dot and the Towel Bigger Than Her
     type: story
@@ -459,6 +459,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-19T09:31:45.214Z
+    doneAt: 2026-12-19T09:45:29.362Z
   - id: story-gigi-lamp-tent-39
     status: pending
     slug: gigi-lamp-tent-39
