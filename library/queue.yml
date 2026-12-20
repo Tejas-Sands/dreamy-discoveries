@@ -461,7 +461,7 @@ items:
     startedAt: 2026-12-19T09:31:45.214Z
     doneAt: 2026-12-19T09:45:29.362Z
   - id: story-gigi-lamp-tent-39
-    status: running
+    status: done
     slug: gigi-lamp-tent-39-welcome
     topic: Gigi and the Lantern in the Wrong Place
     type: story
@@ -469,6 +469,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-20T09:39:25.344Z
+    doneAt: 2026-12-20T09:53:45.082Z
   - id: story-eli-button-sewing-40
     status: pending
     slug: eli-button-sewing-40

@@ -1,6 +1,6 @@
 # Gigi and the Lantern in the Wrong Place
 
-**Status:** Available
+**Status:** Used · 2026-12-20
 
 **Hero:** Gigi
 
@@ -17,6 +17,8 @@ Checking from another person’s height can reveal what they need.
 [Production script](../scripts/gigi-lamp-tent-39.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `gigi-lamp-tent-39`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-gigi-lamp-tent-39-welcome)
 
 ## Read the story
 

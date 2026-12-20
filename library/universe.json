@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-19T09:44:27.668Z",
+  "updatedAt": "2026-12-20T09:52:45.103Z",
   "counts": {
-    "stories": 53,
+    "stories": 54,
     "rhymes": 4,
-    "episodes": 57,
-    "stars": 136
+    "episodes": 58,
+    "stars": 138
   },
   "usage": {
     "tilly": 3,
@@ -22,7 +22,7 @@
     "panda": 2,
     "koala": 2,
     "ladybug": 2,
-    "giraffe": 1,
+    "giraffe": 2,
     "elephant": 1,
     "lion": 1,
     "monkey": 1,
@@ -59,12 +59,12 @@
     "whale": 2,
     "pig": 4,
     "mouse": 4,
-    "squirrel": 5,
+    "squirrel": 6,
     "panda": 4,
     "fish": 4,
     "koala": 4,
     "ladybug": 2,
-    "giraffe": 1,
+    "giraffe": 2,
     "elephant": 1,
     "cat": 3,
     "lion": 1,
@@ -2498,6 +2498,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-dot-towel-pool-38-welcome",
         "tag": "video-dot-towel-pool-38-welcome"
+      }
+    },
+    {
+      "id": "gigi-lamp-tent-39-welcome",
+      "revisionOf": "gigi-lamp-tent-39",
+      "type": "story",
+      "title": "Gigi and the Lantern in the Wrong Place",
+      "hero": "giraffe",
+      "heroName": "Gigi",
+      "cast": [
+        "giraffe",
+        "squirrel"
+      ],
+      "moral": "Checking from another person’s height can reveal what they need.",
+      "moralRhyme": [
+        "Stop and look before you go,",
+        "Check the things you need to know!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "campfire"
+      ],
+      "palette": "ocean",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-20"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-gigi-lamp-tent-39-welcome",
+        "tag": "video-gigi-lamp-tent-39-welcome"
       }
     }
   ]
