@@ -471,7 +471,7 @@ items:
     startedAt: 2026-12-20T09:39:25.344Z
     doneAt: 2026-12-20T09:53:45.082Z
   - id: story-eli-button-sewing-40
-    status: running
+    status: pending
     slug: eli-button-sewing-40-welcome
     topic: Eli and the Button Detective
     type: story
