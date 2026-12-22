@@ -1,6 +1,6 @@
 # Eli and the Button Detective
 
-**Status:** Available
+**Status:** Used · 2026-12-22
 
 **Hero:** Eli
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/eli-button-sewing-40.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `eli-button-sewing-40`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-eli-button-sewing-40-welcome)
 
 ## Read the story
 
