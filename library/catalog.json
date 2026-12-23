@@ -1504,6 +1504,30 @@
       "durationSec": 230,
       "renderedAt": "2026-12-22T10:51:04.485Z",
       "run": "51036093235"
+    },
+    {
+      "slug": "leo-shell-tide-41-welcome",
+      "revisionOf": "leo-shell-tide-41",
+      "title": "Leo and the Tide Pool Reflection",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "lion",
+      "heroName": "Leo",
+      "palette": "sunshine",
+      "backgrounds": [
+        "beach"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-leo-shell-tide-41-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-leo-shell-tide-41-welcome",
+      "durationSec": 259,
+      "renderedAt": "2026-12-23T10:57:03.052Z",
+      "run": "51311678631"
     }
   ],
   "compilations": []

@@ -1,6 +1,6 @@
 # Leo and the Tide Pool Reflection
 
-**Status:** Available
+**Status:** Used · 2026-12-23
 
 **Hero:** Leo
 
@@ -17,6 +17,8 @@ Looking carefully can explain something that first seems mysterious.
 [Production script](../scripts/leo-shell-tide-41.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `leo-shell-tide-41`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-leo-shell-tide-41-welcome)
 
 ## Read the story
 
