@@ -492,7 +492,7 @@ items:
     doneAt: 2026-12-23T10:57:03.483Z
   - id: story-milo-seed-garden-42
     status: running
-    slug: milo-seed-garden-42
+    slug: milo-seed-garden-42-welcome
     topic: Milo and the Garden Shortcut
     type: story
     hero: monkey
