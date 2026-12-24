@@ -1,6 +1,6 @@
 # Milo and the Garden Shortcut
 
-**Status:** Available
+**Status:** Used · 2026-12-24
 
 **Hero:** Milo
 
@@ -17,6 +17,8 @@ Watching where you step can protect something that is still growing.
 [Production script](../scripts/milo-seed-garden-42.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `milo-seed-garden-42`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-milo-seed-garden-42-welcome)
 
 ## Read the story
 

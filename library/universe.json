@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-23T10:55:56.760Z",
+  "updatedAt": "2026-12-24T11:05:59.424Z",
   "counts": {
-    "stories": 56,
+    "stories": 57,
     "rhymes": 4,
-    "episodes": 60,
-    "stars": 142
+    "episodes": 61,
+    "stars": 144
   },
   "usage": {
     "tilly": 3,
@@ -25,7 +25,7 @@
     "giraffe": 2,
     "elephant": 2,
     "lion": 2,
-    "monkey": 1,
+    "monkey": 2,
     "raccoon": 2,
     "sheep": 1,
     "snowman": 1,
@@ -60,7 +60,7 @@
     "pig": 4,
     "mouse": 4,
     "squirrel": 6,
-    "panda": 4,
+    "panda": 5,
     "fish": 4,
     "koala": 4,
     "ladybug": 2,
@@ -69,7 +69,7 @@
     "cat": 3,
     "lion": 2,
     "bee": 3,
-    "monkey": 1,
+    "monkey": 2,
     "raccoon": 2,
     "sheep": 1,
     "snowman": 1,
@@ -2612,6 +2612,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-leo-shell-tide-41-welcome",
         "tag": "video-leo-shell-tide-41-welcome"
+      }
+    },
+    {
+      "id": "milo-seed-garden-42-welcome",
+      "revisionOf": "milo-seed-garden-42",
+      "type": "story",
+      "title": "Milo and the Garden Shortcut",
+      "hero": "monkey",
+      "heroName": "Milo",
+      "cast": [
+        "monkey",
+        "panda"
+      ],
+      "moral": "Watching where you step can protect something that is still growing.",
+      "moralRhyme": [
+        "Little seeds need time to grow,",
+        "Watch the changes, soft and slow!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "garden"
+      ],
+      "palette": "meadow",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-24"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-milo-seed-garden-42-welcome",
+        "tag": "video-milo-seed-garden-42-welcome"
       }
     }
   ]
