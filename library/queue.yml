@@ -491,13 +491,14 @@ items:
     startedAt: 2026-12-23T10:39:51.023Z
     doneAt: 2026-12-23T10:57:03.483Z
   - id: story-milo-seed-garden-42
-    status: pending
+    status: running
     slug: milo-seed-garden-42
     topic: Milo and the Garden Shortcut
     type: story
     hero: monkey
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-24T10:48:15.698Z
   - id: story-rocky-block-block-43
     status: pending
     slug: rocky-block-block-43
