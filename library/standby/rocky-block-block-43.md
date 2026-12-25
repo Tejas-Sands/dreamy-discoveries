@@ -1,6 +1,6 @@
 # Rocky and the Tower with a Tail
 
-**Status:** Available
+**Status:** Used · 2026-12-25
 
 **Hero:** Rocky
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/rocky-block-block-43.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `rocky-block-block-43`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-rocky-block-block-43-welcome)
 
 ## Read the story
 

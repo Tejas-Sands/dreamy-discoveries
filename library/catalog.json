@@ -1552,6 +1552,30 @@
       "durationSec": 261,
       "renderedAt": "2026-12-24T11:07:02.978Z",
       "run": "51568877504"
+    },
+    {
+      "slug": "rocky-block-block-43-welcome",
+      "revisionOf": "rocky-block-block-43",
+      "title": "Rocky and the Tower with a Tail",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "raccoon",
+      "heroName": "Rocky",
+      "palette": "forest",
+      "backgrounds": [
+        "bedroom"
+      ],
+      "lines": 52,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-rocky-block-block-43-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-rocky-block-block-43-welcome",
+      "durationSec": 234,
+      "renderedAt": "2026-12-25T11:13:10.079Z",
+      "run": "51773979079"
     }
   ],
   "compilations": []

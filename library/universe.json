@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-24T11:05:59.424Z",
+  "updatedAt": "2026-12-25T11:12:26.881Z",
   "counts": {
-    "stories": 57,
+    "stories": 58,
     "rhymes": 4,
-    "episodes": 61,
-    "stars": 144
+    "episodes": 62,
+    "stars": 146
   },
   "usage": {
     "tilly": 3,
@@ -26,7 +26,7 @@
     "elephant": 2,
     "lion": 2,
     "monkey": 2,
-    "raccoon": 2,
+    "raccoon": 3,
     "sheep": 1,
     "snowman": 1,
     "tiger": 1,
@@ -57,7 +57,7 @@
     "hippo": 2,
     "frog": 5,
     "whale": 2,
-    "pig": 4,
+    "pig": 5,
     "mouse": 4,
     "squirrel": 6,
     "panda": 5,
@@ -70,7 +70,7 @@
     "lion": 2,
     "bee": 3,
     "monkey": 2,
-    "raccoon": 2,
+    "raccoon": 3,
     "sheep": 1,
     "snowman": 1,
     "dog": 4,
@@ -2651,6 +2651,42 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-milo-seed-garden-42-welcome",
         "tag": "video-milo-seed-garden-42-welcome"
+      }
+    },
+    {
+      "id": "rocky-block-block-43-welcome",
+      "revisionOf": "rocky-block-block-43",
+      "type": "story",
+      "title": "Rocky and the Tower with a Tail",
+      "hero": "raccoon",
+      "heroName": "Rocky",
+      "cast": [
+        "raccoon",
+        "pig"
+      ],
+      "moral": null,
+      "moralRhyme": null,
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "bedroom"
+      ],
+      "palette": "forest",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-25"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-rocky-block-block-43-welcome",
+        "tag": "video-rocky-block-block-43-welcome"
       }
     }
   ]

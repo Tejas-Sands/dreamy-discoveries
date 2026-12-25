@@ -501,7 +501,7 @@ items:
     startedAt: 2026-12-24T10:48:15.698Z
     doneAt: 2026-12-24T11:07:03.389Z
   - id: story-rocky-block-block-43
-    status: running
+    status: done
     slug: rocky-block-block-43-welcome
     topic: Rocky and the Tower with a Tail
     type: story
@@ -509,6 +509,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-25T10:57:24.824Z
+    doneAt: 2026-12-25T11:13:10.328Z
   - id: story-shaun-crayon-drawing-44
     status: pending
     slug: shaun-crayon-drawing-44
