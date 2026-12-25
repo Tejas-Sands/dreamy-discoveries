@@ -502,7 +502,7 @@ items:
     doneAt: 2026-12-24T11:07:03.389Z
   - id: story-rocky-block-block-43
     status: running
-    slug: rocky-block-block-43
+    slug: rocky-block-block-43-welcome
     topic: Rocky and the Tower with a Tail
     type: story
     hero: raccoon
