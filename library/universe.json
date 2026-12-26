@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-25T11:12:26.881Z",
+  "updatedAt": "2026-12-26T10:41:19.590Z",
   "counts": {
-    "stories": 58,
+    "stories": 59,
     "rhymes": 4,
-    "episodes": 62,
-    "stars": 146
+    "episodes": 63,
+    "stars": 148
   },
   "usage": {
     "tilly": 3,
@@ -27,7 +27,7 @@
     "lion": 2,
     "monkey": 2,
     "raccoon": 3,
-    "sheep": 1,
+    "sheep": 2,
     "snowman": 1,
     "tiger": 1,
     "unicorn": 1,
@@ -49,7 +49,7 @@
   },
   "appeared": {
     "tilly": 7,
-    "daisy": 11,
+    "daisy": 12,
     "fiona": 6,
     "ozzy": 12,
     "taffy": 10,
@@ -71,7 +71,7 @@
     "bee": 3,
     "monkey": 2,
     "raccoon": 3,
-    "sheep": 1,
+    "sheep": 2,
     "snowman": 1,
     "dog": 4,
     "tiger": 1,
@@ -2687,6 +2687,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-rocky-block-block-43-welcome",
         "tag": "video-rocky-block-block-43-welcome"
+      }
+    },
+    {
+      "id": "shaun-crayon-drawing-44-welcome",
+      "revisionOf": "shaun-crayon-drawing-44",
+      "type": "story",
+      "title": "Shaun and the Crayon That Looked Broken",
+      "hero": "sheep",
+      "heroName": "Shaun",
+      "cast": [
+        "sheep",
+        "daisy"
+      ],
+      "moral": "Looking closely before giving up can reveal a useful new way.",
+      "moralRhyme": [
+        "Stop and look before you go,",
+        "Check the things you need to know!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "bedroom"
+      ],
+      "palette": "ocean",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-26"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-shaun-crayon-drawing-44-welcome",
+        "tag": "video-shaun-crayon-drawing-44-welcome"
       }
     }
   ]

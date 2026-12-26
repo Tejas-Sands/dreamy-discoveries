@@ -1,6 +1,6 @@
 # Shaun and the Crayon That Looked Broken
 
-**Status:** Available
+**Status:** Used · 2026-12-26
 
 **Hero:** Shaun
 
@@ -17,6 +17,8 @@ Looking closely before giving up can reveal a useful new way.
 [Production script](../scripts/shaun-crayon-drawing-44.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `shaun-crayon-drawing-44`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-shaun-crayon-drawing-44-welcome)
 
 ## Read the story
 

@@ -1576,6 +1576,30 @@
       "durationSec": 234,
       "renderedAt": "2026-12-25T11:13:10.079Z",
       "run": "51773979079"
+    },
+    {
+      "slug": "shaun-crayon-drawing-44-welcome",
+      "revisionOf": "shaun-crayon-drawing-44",
+      "title": "Shaun and the Crayon That Looked Broken",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "sheep",
+      "heroName": "Shaun",
+      "palette": "ocean",
+      "backgrounds": [
+        "bedroom"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-shaun-crayon-drawing-44-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-shaun-crayon-drawing-44-welcome",
+      "durationSec": 261,
+      "renderedAt": "2026-12-26T10:42:12.072Z",
+      "run": "51934746447"
     }
   ],
   "compilations": []
