@@ -512,7 +512,7 @@ items:
     doneAt: 2026-12-25T11:13:10.328Z
   - id: story-shaun-crayon-drawing-44
     status: running
-    slug: shaun-crayon-drawing-44
+    slug: shaun-crayon-drawing-44-welcome
     topic: Shaun and the Crayon That Looked Broken
     type: story
     hero: sheep
