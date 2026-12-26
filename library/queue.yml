@@ -511,13 +511,14 @@ items:
     startedAt: 2026-12-25T10:57:24.824Z
     doneAt: 2026-12-25T11:13:10.328Z
   - id: story-shaun-crayon-drawing-44
-    status: pending
+    status: running
     slug: shaun-crayon-drawing-44
     topic: Shaun and the Crayon That Looked Broken
     type: story
     hero: sheep
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-26T10:28:59.115Z
   - id: story-frosty-kite-kite-45
     status: pending
     slug: frosty-kite-kite-45
