@@ -522,7 +522,7 @@ items:
     doneAt: 2026-12-26T10:42:12.397Z
   - id: story-frosty-kite-kite-45
     status: running
-    slug: frosty-kite-kite-45
+    slug: frosty-kite-kite-45-welcome
     topic: Frosty and the Kite That Wanted a Scarf
     type: story
     hero: snowman
