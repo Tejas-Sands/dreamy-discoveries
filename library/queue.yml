@@ -521,13 +521,14 @@ items:
     startedAt: 2026-12-26T10:28:59.115Z
     doneAt: 2026-12-26T10:42:12.397Z
   - id: story-frosty-kite-kite-45
-    status: pending
+    status: running
     slug: frosty-kite-kite-45
     topic: Frosty and the Kite That Wanted a Scarf
     type: story
     hero: snowman
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-27T10:37:56.051Z
   - id: story-tigress-drum-drum-46
     status: pending
     slug: tigress-drum-drum-46
