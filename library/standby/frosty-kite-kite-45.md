@@ -1,6 +1,6 @@
 # Frosty and the Kite That Wanted a Scarf
 
-**Status:** Available
+**Status:** Used · 2026-12-27
 
 **Hero:** Frosty
 
@@ -17,6 +17,8 @@ Adapting a plan to the weather can help it work better.
 [Production script](../scripts/frosty-kite-kite-45.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `frosty-kite-kite-45`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-frosty-kite-kite-45-welcome)
 
 ## Read the story
 

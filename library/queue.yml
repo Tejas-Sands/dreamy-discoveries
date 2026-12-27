@@ -521,7 +521,7 @@ items:
     startedAt: 2026-12-26T10:28:59.115Z
     doneAt: 2026-12-26T10:42:12.397Z
   - id: story-frosty-kite-kite-45
-    status: running
+    status: done
     slug: frosty-kite-kite-45-welcome
     topic: Frosty and the Kite That Wanted a Scarf
     type: story
@@ -529,6 +529,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-27T10:37:56.051Z
+    doneAt: 2026-12-27T10:58:41.406Z
   - id: story-tigress-drum-drum-46
     status: pending
     slug: tigress-drum-drum-46

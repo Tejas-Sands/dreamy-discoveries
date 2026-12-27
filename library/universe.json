@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-26T10:41:19.590Z",
+  "updatedAt": "2026-12-27T10:57:57.393Z",
   "counts": {
-    "stories": 59,
+    "stories": 60,
     "rhymes": 4,
-    "episodes": 63,
-    "stars": 148
+    "episodes": 64,
+    "stars": 150
   },
   "usage": {
     "tilly": 3,
@@ -28,7 +28,7 @@
     "monkey": 2,
     "raccoon": 3,
     "sheep": 2,
-    "snowman": 1,
+    "snowman": 2,
     "tiger": 1,
     "unicorn": 1,
     "zebra": 1,
@@ -51,7 +51,7 @@
     "tilly": 7,
     "daisy": 12,
     "fiona": 6,
-    "ozzy": 12,
+    "ozzy": 13,
     "taffy": 10,
     "ben": 11,
     "hippo": 2,
@@ -72,7 +72,7 @@
     "monkey": 2,
     "raccoon": 3,
     "sheep": 2,
-    "snowman": 1,
+    "snowman": 2,
     "dog": 4,
     "tiger": 1,
     "unicorn": 1,
@@ -2726,6 +2726,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-shaun-crayon-drawing-44-welcome",
         "tag": "video-shaun-crayon-drawing-44-welcome"
+      }
+    },
+    {
+      "id": "frosty-kite-kite-45-welcome",
+      "revisionOf": "frosty-kite-kite-45",
+      "type": "story",
+      "title": "Frosty and the Kite That Wanted a Scarf",
+      "hero": "snowman",
+      "heroName": "Frosty",
+      "cast": [
+        "snowman",
+        "ozzy"
+      ],
+      "moral": "Adapting a plan to the weather can help it work better.",
+      "moralRhyme": [
+        "Ask what help a friend might need,",
+        "Then a useful hand can lead!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "snow"
+      ],
+      "palette": "candy",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-27"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-frosty-kite-kite-45-welcome",
+        "tag": "video-frosty-kite-kite-45-welcome"
       }
     }
   ]

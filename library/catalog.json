@@ -1600,6 +1600,30 @@
       "durationSec": 261,
       "renderedAt": "2026-12-26T10:42:12.072Z",
       "run": "51934746447"
+    },
+    {
+      "slug": "frosty-kite-kite-45-welcome",
+      "revisionOf": "frosty-kite-kite-45",
+      "title": "Frosty and the Kite That Wanted a Scarf",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "snowman",
+      "heroName": "Frosty",
+      "palette": "candy",
+      "backgrounds": [
+        "snow"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-frosty-kite-kite-45-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-frosty-kite-kite-45-welcome",
+      "durationSec": 259,
+      "renderedAt": "2026-12-27T10:58:41.152Z",
+      "run": "52095985355"
     }
   ],
   "compilations": []
