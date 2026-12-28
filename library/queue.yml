@@ -531,7 +531,7 @@ items:
     startedAt: 2026-12-27T10:37:56.051Z
     doneAt: 2026-12-27T10:58:41.406Z
   - id: story-tigress-drum-drum-46
-    status: running
+    status: done
     slug: tigress-drum-drum-46-welcome
     topic: Tigress and the Underwater Drum Solo
     type: story
@@ -539,6 +539,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-28T12:07:32.352Z
+    doneAt: 2026-12-28T12:27:28.230Z
   - id: story-sparkle-picnic-picnic-47
     status: pending
     slug: sparkle-picnic-picnic-47

@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-27T10:57:57.393Z",
+  "updatedAt": "2026-12-28T12:26:37.166Z",
   "counts": {
-    "stories": 60,
+    "stories": 61,
     "rhymes": 4,
-    "episodes": 64,
-    "stars": 150
+    "episodes": 65,
+    "stars": 152
   },
   "usage": {
     "tilly": 3,
@@ -29,7 +29,7 @@
     "raccoon": 3,
     "sheep": 2,
     "snowman": 2,
-    "tiger": 1,
+    "tiger": 2,
     "unicorn": 1,
     "zebra": 1,
     "horse": 1,
@@ -61,7 +61,7 @@
     "mouse": 4,
     "squirrel": 6,
     "panda": 5,
-    "fish": 4,
+    "fish": 5,
     "koala": 4,
     "ladybug": 2,
     "giraffe": 2,
@@ -74,7 +74,7 @@
     "sheep": 2,
     "snowman": 2,
     "dog": 4,
-    "tiger": 1,
+    "tiger": 2,
     "unicorn": 1,
     "zebra": 1,
     "horse": 1,
@@ -2765,6 +2765,42 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-frosty-kite-kite-45-welcome",
         "tag": "video-frosty-kite-kite-45-welcome"
+      }
+    },
+    {
+      "id": "tigress-drum-drum-46-welcome",
+      "revisionOf": "tigress-drum-drum-46",
+      "type": "story",
+      "title": "Tigress and the Underwater Drum Solo",
+      "hero": "tiger",
+      "heroName": "Tigress",
+      "cast": [
+        "tiger",
+        "fish"
+      ],
+      "moral": null,
+      "moralRhyme": null,
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "bedroom"
+      ],
+      "palette": "sunshine",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-28"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-tigress-drum-drum-46-welcome",
+        "tag": "video-tigress-drum-drum-46-welcome"
       }
     }
   ]

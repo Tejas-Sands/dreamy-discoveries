@@ -1624,6 +1624,30 @@
       "durationSec": 259,
       "renderedAt": "2026-12-27T10:58:41.152Z",
       "run": "52095985355"
+    },
+    {
+      "slug": "tigress-drum-drum-46-welcome",
+      "revisionOf": "tigress-drum-drum-46",
+      "title": "Tigress and the Underwater Drum Solo",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "tiger",
+      "heroName": "Tigress",
+      "palette": "sunshine",
+      "backgrounds": [
+        "bedroom"
+      ],
+      "lines": 52,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-tigress-drum-drum-46-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-tigress-drum-drum-46-welcome",
+      "durationSec": 243,
+      "renderedAt": "2026-12-28T12:27:27.955Z",
+      "run": "52291494916"
     }
   ],
   "compilations": []

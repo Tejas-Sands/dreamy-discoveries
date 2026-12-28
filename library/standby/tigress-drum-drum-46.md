@@ -1,6 +1,6 @@
 # Tigress and the Underwater Drum Solo
 
-**Status:** Available
+**Status:** Used · 2026-12-28
 
 **Hero:** Tigress
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/tigress-drum-drum-46.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `tigress-drum-drum-46`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-tigress-drum-drum-46-welcome)
 
 ## Read the story
 
