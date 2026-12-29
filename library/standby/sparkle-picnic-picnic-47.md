@@ -1,6 +1,6 @@
 # Sparkle and the Picnic Promise
 
-**Status:** Available
+**Status:** Used · 2026-12-29
 
 **Hero:** Sparkle
 
@@ -17,6 +17,8 @@ Keeping a promise includes returning to finish the job.
 [Production script](../scripts/sparkle-picnic-picnic-47.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `sparkle-picnic-picnic-47`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-sparkle-picnic-picnic-47-welcome)
 
 ## Read the story
 

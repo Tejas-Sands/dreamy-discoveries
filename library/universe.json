@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-28T12:26:37.166Z",
+  "updatedAt": "2026-12-29T11:46:25.661Z",
   "counts": {
-    "stories": 61,
+    "stories": 62,
     "rhymes": 4,
-    "episodes": 65,
-    "stars": 152
+    "episodes": 66,
+    "stars": 154
   },
   "usage": {
     "tilly": 3,
@@ -30,7 +30,7 @@
     "sheep": 2,
     "snowman": 2,
     "tiger": 2,
-    "unicorn": 1,
+    "unicorn": 2,
     "zebra": 1,
     "horse": 1,
     "cow": 1,
@@ -62,7 +62,7 @@
     "squirrel": 6,
     "panda": 5,
     "fish": 5,
-    "koala": 4,
+    "koala": 5,
     "ladybug": 2,
     "giraffe": 2,
     "elephant": 2,
@@ -75,7 +75,7 @@
     "snowman": 2,
     "dog": 4,
     "tiger": 2,
-    "unicorn": 1,
+    "unicorn": 2,
     "zebra": 1,
     "horse": 1,
     "cow": 1,
@@ -2801,6 +2801,46 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-tigress-drum-drum-46-welcome",
         "tag": "video-tigress-drum-drum-46-welcome"
+      }
+    },
+    {
+      "id": "sparkle-picnic-picnic-47-welcome",
+      "revisionOf": "sparkle-picnic-picnic-47",
+      "type": "story",
+      "title": "Sparkle and the Picnic Promise",
+      "hero": "unicorn",
+      "heroName": "Sparkle",
+      "cast": [
+        "unicorn",
+        "koala"
+      ],
+      "moral": "Keeping a promise includes returning to finish the job.",
+      "moralRhyme": [
+        "Do the little job you say,",
+        "Then make time for extra play!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "park",
+        "garden"
+      ],
+      "palette": "meadow",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-29"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-sparkle-picnic-picnic-47-welcome",
+        "tag": "video-sparkle-picnic-picnic-47-welcome"
       }
     }
   ]

@@ -541,7 +541,7 @@ items:
     startedAt: 2026-12-28T12:07:32.352Z
     doneAt: 2026-12-28T12:27:28.230Z
   - id: story-sparkle-picnic-picnic-47
-    status: running
+    status: done
     slug: sparkle-picnic-picnic-47-welcome
     topic: Sparkle and the Picnic Promise
     type: story
@@ -549,6 +549,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-29T11:28:47.668Z
+    doneAt: 2026-12-29T11:47:26.962Z
   - id: story-ziggy-paint-painting-48
     status: pending
     slug: ziggy-paint-painting-48

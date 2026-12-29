@@ -1648,6 +1648,31 @@
       "durationSec": 243,
       "renderedAt": "2026-12-28T12:27:27.955Z",
       "run": "52291494916"
+    },
+    {
+      "slug": "sparkle-picnic-picnic-47-welcome",
+      "revisionOf": "sparkle-picnic-picnic-47",
+      "title": "Sparkle and the Picnic Promise",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "unicorn",
+      "heroName": "Sparkle",
+      "palette": "meadow",
+      "backgrounds": [
+        "park",
+        "garden"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-sparkle-picnic-picnic-47-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-sparkle-picnic-picnic-47-welcome",
+      "durationSec": 266,
+      "renderedAt": "2026-12-29T11:47:26.591Z",
+      "run": "52510870591"
     }
   ],
   "compilations": []
