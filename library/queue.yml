@@ -542,7 +542,7 @@ items:
     doneAt: 2026-12-28T12:27:28.230Z
   - id: story-sparkle-picnic-picnic-47
     status: running
-    slug: sparkle-picnic-picnic-47
+    slug: sparkle-picnic-picnic-47-welcome
     topic: Sparkle and the Picnic Promise
     type: story
     hero: unicorn
