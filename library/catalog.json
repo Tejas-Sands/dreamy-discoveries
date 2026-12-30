@@ -1673,6 +1673,30 @@
       "durationSec": 266,
       "renderedAt": "2026-12-29T11:47:26.591Z",
       "run": "52510870591"
+    },
+    {
+      "slug": "ziggy-paint-painting-48-welcome",
+      "revisionOf": "ziggy-paint-painting-48",
+      "title": "Ziggy and the Striped Painting",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "zebra",
+      "heroName": "Ziggy",
+      "palette": "forest",
+      "backgrounds": [
+        "kitchen"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-ziggy-paint-painting-48-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-ziggy-paint-painting-48-welcome",
+      "durationSec": 266,
+      "renderedAt": "2026-12-30T11:18:46.187Z",
+      "run": "52736634235"
     }
   ],
   "compilations": []

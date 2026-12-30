@@ -1,6 +1,6 @@
 # Ziggy and the Striped Painting
 
-**Status:** Available
+**Status:** Used · 2026-12-30
 
 **Hero:** Ziggy
 
@@ -17,6 +17,8 @@ Checking the evidence can be kinder than blaming a friend.
 [Production script](../scripts/ziggy-paint-painting-48.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `ziggy-paint-painting-48`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-ziggy-paint-painting-48-welcome)
 
 ## Read the story
 

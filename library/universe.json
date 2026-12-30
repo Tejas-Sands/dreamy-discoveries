@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2026-12-29T11:46:25.661Z",
+  "updatedAt": "2026-12-30T11:17:46.607Z",
   "counts": {
-    "stories": 62,
+    "stories": 63,
     "rhymes": 4,
-    "episodes": 66,
-    "stars": 154
+    "episodes": 67,
+    "stars": 156
   },
   "usage": {
     "tilly": 3,
@@ -31,7 +31,7 @@
     "snowman": 2,
     "tiger": 2,
     "unicorn": 2,
-    "zebra": 1,
+    "zebra": 2,
     "horse": 1,
     "cow": 1,
     "dog": 1,
@@ -58,7 +58,7 @@
     "frog": 5,
     "whale": 2,
     "pig": 5,
-    "mouse": 4,
+    "mouse": 5,
     "squirrel": 6,
     "panda": 5,
     "fish": 5,
@@ -76,7 +76,7 @@
     "dog": 4,
     "tiger": 2,
     "unicorn": 2,
-    "zebra": 1,
+    "zebra": 2,
     "horse": 1,
     "cow": 1,
     "chick": 1,
@@ -2841,6 +2841,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-sparkle-picnic-picnic-47-welcome",
         "tag": "video-sparkle-picnic-picnic-47-welcome"
+      }
+    },
+    {
+      "id": "ziggy-paint-painting-48-welcome",
+      "revisionOf": "ziggy-paint-painting-48",
+      "type": "story",
+      "title": "Ziggy and the Striped Painting",
+      "hero": "zebra",
+      "heroName": "Ziggy",
+      "cast": [
+        "zebra",
+        "mouse"
+      ],
+      "moral": "Checking the evidence can be kinder than blaming a friend.",
+      "moralRhyme": [
+        "Stop and look before you go,",
+        "Check the things you need to know!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "kitchen"
+      ],
+      "palette": "forest",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2026-12",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2026-12-30"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-ziggy-paint-painting-48-welcome",
+        "tag": "video-ziggy-paint-painting-48-welcome"
       }
     }
   ]

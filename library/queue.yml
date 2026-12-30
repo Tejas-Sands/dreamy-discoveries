@@ -551,7 +551,7 @@ items:
     startedAt: 2026-12-29T11:28:47.668Z
     doneAt: 2026-12-29T11:47:26.962Z
   - id: story-ziggy-paint-painting-48
-    status: running
+    status: done
     slug: ziggy-paint-painting-48-welcome
     topic: Ziggy and the Striped Painting
     type: story
@@ -559,6 +559,7 @@ items:
     minutes: 5.5
     addedAt: 2026-10-08
     startedAt: 2026-12-30T11:04:37.987Z
+    doneAt: 2026-12-30T11:18:46.573Z
   - id: story-harry-story-story-49
     status: pending
     slug: harry-story-story-49
