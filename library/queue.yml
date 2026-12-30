@@ -552,7 +552,7 @@ items:
     doneAt: 2026-12-29T11:47:26.962Z
   - id: story-ziggy-paint-painting-48
     status: running
-    slug: ziggy-paint-painting-48
+    slug: ziggy-paint-painting-48-welcome
     topic: Ziggy and the Striped Painting
     type: story
     hero: zebra
