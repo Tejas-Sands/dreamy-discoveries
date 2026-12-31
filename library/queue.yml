@@ -562,7 +562,7 @@ items:
     doneAt: 2026-12-30T11:18:46.573Z
   - id: story-harry-story-story-49
     status: running
-    slug: harry-story-story-49
+    slug: harry-story-story-49-welcome
     topic: Harry and the Story That Lost Its Ending
     type: story
     hero: horse
