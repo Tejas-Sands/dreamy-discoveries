@@ -561,13 +561,14 @@ items:
     startedAt: 2026-12-30T11:04:37.987Z
     doneAt: 2026-12-30T11:18:46.573Z
   - id: story-harry-story-story-49
-    status: pending
+    status: running
     slug: harry-story-story-49
     topic: Harry and the Story That Lost Its Ending
     type: story
     hero: horse
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2026-12-31T11:25:42.114Z
   - id: story-bessie-watering-garden-50
     status: pending
     slug: bessie-watering-garden-50
