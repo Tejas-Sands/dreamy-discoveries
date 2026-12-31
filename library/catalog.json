@@ -1697,6 +1697,30 @@
       "durationSec": 266,
       "renderedAt": "2026-12-30T11:18:46.187Z",
       "run": "52736634235"
+    },
+    {
+      "slug": "harry-story-story-49-welcome",
+      "revisionOf": "harry-story-story-49",
+      "title": "Harry and the Story That Lost Its Ending",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "horse",
+      "heroName": "Harry",
+      "palette": "ocean",
+      "backgrounds": [
+        "bedroom"
+      ],
+      "lines": 52,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2026-12",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-harry-story-story-49-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-harry-story-story-49-welcome",
+      "durationSec": 245,
+      "renderedAt": "2026-12-31T11:44:47.597Z",
+      "run": "52956006915"
     }
   ],
   "compilations": []

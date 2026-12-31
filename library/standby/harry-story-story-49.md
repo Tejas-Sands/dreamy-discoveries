@@ -1,6 +1,6 @@
 # Harry and the Story That Lost Its Ending
 
-**Status:** Available
+**Status:** Used · 2026-12-31
 
 **Hero:** Harry
 
@@ -17,6 +17,8 @@
 [Production script](../scripts/harry-story-story-49.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `harry-story-story-49`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-harry-story-story-49-welcome)
 
 ## Read the story
 
