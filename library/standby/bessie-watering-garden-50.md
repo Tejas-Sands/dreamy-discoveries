@@ -1,6 +1,6 @@
 # Bessie and the Patient Little Seed
 
-**Status:** Available
+**Status:** Used · 2027-01-02
 
 **Hero:** Bessie
 
@@ -17,6 +17,8 @@ Waiting and watching can be part of caring for something.
 [Production script](../scripts/bessie-watering-garden-50.json) · [All standby stories](../STANDBY.md)
 
 To produce this story, run **Make video** with **slug** = `bessie-watering-garden-50`.
+
+[Completed video release](https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bessie-watering-garden-50-welcome)
 
 ## Read the story
 

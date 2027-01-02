@@ -1721,6 +1721,30 @@
       "durationSec": 245,
       "renderedAt": "2027-01-01T11:54:28.897Z",
       "run": "53133140576"
+    },
+    {
+      "slug": "bessie-watering-garden-50-welcome",
+      "revisionOf": "bessie-watering-garden-50",
+      "title": "Bessie and the Patient Little Seed",
+      "type": "story",
+      "template": null,
+      "topic": null,
+      "hero": "cow",
+      "heroName": "Bessie",
+      "palette": "candy",
+      "backgrounds": [
+        "garden"
+      ],
+      "lines": 60,
+      "stars": 2,
+      "questions": 2,
+      "status": "released",
+      "months": "2027-01",
+      "releaseUrl": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bessie-watering-garden-50-welcome",
+      "release": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bessie-watering-garden-50-welcome",
+      "durationSec": 266,
+      "renderedAt": "2027-01-02T10:57:47.864Z",
+      "run": "53286086262"
     }
   ],
   "compilations": []

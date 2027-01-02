@@ -1,12 +1,12 @@
 {
   "universe": "Sunny Meadow",
   "version": 1,
-  "updatedAt": "2027-01-01T11:53:48.401Z",
+  "updatedAt": "2027-01-02T10:56:54.876Z",
   "counts": {
-    "stories": 64,
+    "stories": 65,
     "rhymes": 4,
-    "episodes": 68,
-    "stars": 158
+    "episodes": 69,
+    "stars": 160
   },
   "usage": {
     "tilly": 3,
@@ -33,7 +33,7 @@
     "unicorn": 2,
     "zebra": 2,
     "horse": 2,
-    "cow": 1,
+    "cow": 2,
     "dog": 1,
     "cat": 1,
     "chick": 1,
@@ -66,7 +66,7 @@
     "ladybug": 2,
     "giraffe": 2,
     "elephant": 2,
-    "cat": 3,
+    "cat": 4,
     "lion": 2,
     "bee": 3,
     "monkey": 2,
@@ -78,7 +78,7 @@
     "unicorn": 2,
     "zebra": 2,
     "horse": 2,
-    "cow": 1,
+    "cow": 2,
     "chick": 1,
     "hedgehog": 2,
     "dinosaur": 1,
@@ -2916,6 +2916,45 @@
       "release": {
         "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-harry-story-story-49-welcome",
         "tag": "video-harry-story-story-49-welcome"
+      }
+    },
+    {
+      "id": "bessie-watering-garden-50-welcome",
+      "revisionOf": "bessie-watering-garden-50",
+      "type": "story",
+      "title": "Bessie and the Patient Little Seed",
+      "hero": "cow",
+      "heroName": "Bessie",
+      "cast": [
+        "cow",
+        "cat"
+      ],
+      "moral": "Waiting and watching can be part of caring for something.",
+      "moralRhyme": [
+        "Little seeds need time to grow,",
+        "Watch the changes, soft and slow!"
+      ],
+      "catchphrases": [],
+      "questions": 2,
+      "stars": 2,
+      "backgrounds": [
+        "garden"
+      ],
+      "palette": "candy",
+      "firsts": [],
+      "status": "released",
+      "template": null,
+      "topic": null,
+      "months": "2027-01",
+      "timeline": {
+        "scripted": null,
+        "voiced": null,
+        "rendered": null,
+        "released": "2027-01-02"
+      },
+      "release": {
+        "url": "https://github.com/Tejas-Sands/dreamy-discoveries/releases/tag/video-bessie-watering-garden-50-welcome",
+        "tag": "video-bessie-watering-garden-50-welcome"
       }
     }
   ]
