@@ -571,13 +571,14 @@ items:
     startedAt: 2027-01-01T11:38:56.568Z
     doneAt: 2027-01-01T11:54:29.136Z
   - id: story-bessie-watering-garden-50
-    status: pending
+    status: running
     slug: bessie-watering-garden-50
     topic: Bessie and the Patient Little Seed
     type: story
     hero: cow
     minutes: 5.5
     addedAt: 2026-10-08
+    startedAt: 2027-01-02T10:42:08.227Z
   - id: story-bao-and-the-picture-that-stayed-private
     status: pending
     slug: bao-and-the-picture-that-stayed-private
