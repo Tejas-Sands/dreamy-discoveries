@@ -572,7 +572,7 @@ items:
     doneAt: 2027-01-01T11:54:29.136Z
   - id: story-bessie-watering-garden-50
     status: running
-    slug: bessie-watering-garden-50
+    slug: bessie-watering-garden-50-welcome
     topic: Bessie and the Patient Little Seed
     type: story
     hero: cow
